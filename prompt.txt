@@ -1,0 +1,261 @@
+You are a Principal AI Backend Engineer, RAG Architect, and Senior NestJS Developer.
+
+Extend the existing AI PDF Ingestion Pipeline into a complete Automated AI Knowledge Ingestion Pipeline.
+
+This project is for an AI Engineering course.
+
+The code must be production-ready, modular, beginner-friendly, and easy to extend in future RAG videos.
+
+====================================================
+GOAL
+====================================================
+
+Build an end-to-end AI Knowledge Ingestion Pipeline.
+
+After uploading a PDF, the application should:
+
+1. Parse the PDF
+2. Convert it to Markdown
+3. Extract Metadata
+4. Clean the document
+5. Generate Recursive Chunks
+6. Generate Semantic Chunks
+7. Build Parent-Child relationships
+8. Send the cleaned document to Gemini for summarization
+9. Display every processing stage visually
+
+Do NOT implement vector databases yet.
+
+Do NOT implement embeddings yet.
+
+Today's focus is only the ingestion pipeline and chunk generation.
+
+====================================================
+TECH STACK
+====================================================
+
+Backend
+
+- NestJS
+- TypeScript
+- Multer
+- pdf-parse
+- @google/genai
+- Gemini 2.5 Flash
+- @nestjs/config
+
+Frontend
+
+- HTML
+- Tailwind CSS
+- Vanilla JavaScript
+
+Do NOT use:
+
+- React
+- Next.js
+- Redis
+- Docker
+- Database
+
+====================================================
+BACKEND FEATURES
+====================================================
+
+POST /ai/upload
+
+Workflow
+
+Upload PDF
+
+↓
+
+Extract Text
+
+↓
+
+Markdown Conversion
+
+↓
+
+Metadata Extraction
+
+↓
+
+Cleaning Pipeline
+
+↓
+
+Recursive Chunking
+
+↓
+
+Semantic Chunking
+
+↓
+
+Parent-Child Mapping
+
+↓
+
+Gemini Summary
+
+↓
+
+Return JSON
+
+====================================================
+CHUNKING
+====================================================
+
+Implement three chunking strategies.
+
+1. Recursive Chunking
+
+Split using
+
+- Headings
+- Paragraphs
+- Sentences
+
+2. Semantic Chunking
+
+Keep related paragraphs together.
+
+Use simple rule-based semantic grouping.
+
+(No embeddings required.)
+
+3. Parent Child Retrieval Structure
+
+Each Parent contains
+
+- title
+- markdown
+- childChunks
+
+Each Child contains
+
+- id
+- content
+- parentId
+
+====================================================
+FRONTEND
+====================================================
+
+Build a modern dashboard.
+
+Use Tailwind CSS.
+
+Include
+
+PDF Upload
+
+Processing Timeline
+
+Metadata Card
+
+Markdown Viewer
+
+Summary Card
+
+Chunk Statistics
+
+Recursive Chunk Viewer
+
+Semantic Chunk Viewer
+
+Parent Child Tree
+
+The chunk explorer should clearly show
+
+Parent
+
+↓
+
+Child 1
+
+↓
+
+Child 2
+
+↓
+
+Child 3
+
+Use beautiful cards.
+
+No React.
+
+====================================================
+USER EXPERIENCE
+====================================================
+
+Show every processing stage.
+
+Uploading PDF...
+
+↓
+
+Parsing...
+
+↓
+
+Markdown...
+
+↓
+
+Metadata...
+
+↓
+
+Cleaning...
+
+↓
+
+Recursive Chunking...
+
+↓
+
+Semantic Chunking...
+
+↓
+
+Building Parent Child Tree...
+
+↓
+
+Gemini Summary...
+
+↓
+
+Completed
+
+====================================================
+OUTPUT
+====================================================
+
+Generate the COMPLETE project.
+
+Explain every important file.
+
+Provide
+
+npm install
+
+.env
+
+Run instructions
+
+Browser testing
+
+Architecture explanation
+
+Folder structure
+
+The browser should be the only tool required for testing.
+
+Do not require Postman or Thunder Client.
+
+The final project should look like a production AI Knowledge Processing Dashboard.
