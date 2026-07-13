@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm audit *)",
+      "Bash(rm -rf node_modules package-lock.json)",
+      "Bash(npx nest *)",
+      "Bash(mkdir -p \"C:\\\\Users\\\\Techzeen\\\\Desktop\\\\Chunking\\\\.claude\")",
+      "Bash(python -c \"import reportlab\")",
+      "Bash(pip install *)",
+      "Bash(python make_sample_pdf.py)",
+      "Bash(node \"C:\\\\Users\\\\Techzeen\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-Techzeen-Desktop-Chunking\\\\b684d36c-2a17-40c4-a8dd-83ed664a208a\\\\scratchpad\\\\test-chunkers.js\")",
+      "Bash(cp \"C:\\\\Users\\\\Techzeen\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-Techzeen-Desktop-Chunking\\\\b684d36c-2a17-40c4-a8dd-83ed664a208a\\\\scratchpad\\\\test-chunkers.js\" \"C:\\\\Users\\\\Techzeen\\\\Desktop\\\\Chunking\\\\test-chunkers.js\")",
+      "Bash(node test-chunkers.js)",
+      "Bash(curl -s -X POST http://localhost:3000/ai/upload -F \"file=@package.json;type=application/json\")"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "ai-knowledge-ingestion-pipeline",
+  "version": "1.0.0",
+  "description": "Automated AI Knowledge Ingestion Pipeline - PDF to Markdown, Metadata, Cleaning, Recursive & Semantic Chunking, Parent-Child mapping, and Gemini summarization",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "nest build",
+    "start": "nest start",
+    "start:dev": "nest start --watch",
+    "start:debug": "nest start --debug --watch",
+    "start:prod": "node dist/main"
+  },
+  "dependencies": {
+    "@google/genai": "^0.14.0",
+    "@nestjs/common": "^11.1.6",
+    "@nestjs/config": "^4.0.2",
+    "@nestjs/core": "^11.1.6",
+    "@nestjs/platform-express": "^11.1.6",
+    "@nestjs/serve-static": "^5.0.3",
+    "multer": "^2.0.1",
+    "pdf-parse": "^1.1.1",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.1"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^11.0.7",
+    "@types/express": "^4.17.21",
+    "@types/multer": "^1.4.12",
+    "@types/node": "^20.17.6",
+    "@types/pdf-parse": "^1.1.4",
+    "typescript": "^5.6.3"
+  }
+}
